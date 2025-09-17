@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Printing Services - Mokgalabja Legong Projects</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<img src="images/logo.jpg" alt="Company Logo" class="logo">
+<h1>Printing Services</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact</a>
+<a href="cipc.html">CIPC Services</a>
+<a href="sars.html">SARS Services</a>
+</nav>
+
+<section class="banner">
+<h2>Affordable & Reliable Printing Solutions</h2>
+<p>We offer high-quality printing and digital services tailored to your needs.</p>
+</section>
+
+<div class="container services-list">
+<h2>Our Printing & Digital Services</h2>
+
+<details>
+  <summary>Copying</summary>
+  <ul>
+    <li>Black & White: R2 per page</li>
+    <li>Color: R5 per page</li>
+  </ul>
+</details>
+
+<details>
+  <summary>Typing</summary>
+  <ul>
+    <li>R15 per page</li>
+  </ul>
+</details>
+
+<details>
+  <summary>Printouts</summary>
+  <ul>
+    <li>A4 Black & White: R5</li>
+    <li>A4 Color: R8</li>
+    <li>A4 Picture/Photo Color: R20</li>
+    <li>A4 Certificate Hard Page Color: R20</li>
+  </ul>
+</details>
+
+<details>
+  <summary>Scanning</summary>
+  <ul>
+    <li>R5 per page</li>
+  </ul>
+</details>
+
+<details>
+  <summary>Emailing</summary>
+  <ul>
+    <li>R8 per page</li>
+  </ul>
+</details>
+
+<details>
+  <summary>Quotations & Invoices</summary>
+  <ul>
+    <li>R40 each</li>
+  </ul>
+</details>
+
+<details>
+  <summary>Internet Access</summary>
+  <ul>
+    <li>Unlimited Day Pass: R50</li>
+  </ul>
+</details>
+
+<details>
+  <summary>Custom Print & Signage</summary>
+  <ul>
+    <li>Magnetic Stickers</li>
+    <li>Welcome Boards</li>
+    <li>Photo Enlargement</li>
+    <li>Vinyl Stickers</li>
+    <li>PVC Advertisement</li>
+    <li>Menus</li>
+  </ul>
+</details>
+
+<details>
+  <summary>Paper Products</summary>
+  <ul>
+    <li>Notebooks</li>
+    <li>Printer Papers</li>
+    <li>Envelopes</li>
+  </ul>
+</details>
+
+<details>
+  <summary>Writing Supplies</summary>
+  <ul>
+    <li>Pens</li>
+    <li>Markers</li>
+  </ul>
+</details>
+
+<a href="index.html" class="back-home">Back to Home</a>
+</div>
+
+<a href="https://wa.me/27648342014?text=Hi,%20I%20want%20to%20book%20Printing%20Services%20at%20Mokgalabja%20Legong%20Projects" 
+class="whatsapp-float" target="_blank">📲</a>
+
+<script>
+document.querySelectorAll('details').forEach(detail => {
+  detail.addEventListener('toggle', event => {
+    const ul = detail.querySelector('ul');
+    if (detail.open) {
+      ul.style.maxHeight = ul.scrollHeight + "px";
+    } else {
+      ul.style.maxHeight = "0";
+    }
+  });
+});
+</script>
+
+<footer>
+<p>&copy; 2025 Mokgalabja Legong Projects</p>
+</footer>
+</body>
+</html>

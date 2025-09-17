@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SARS Services - Mokgalabja Legong Projects</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<img src="images/logo.jpg" alt="Company Logo" class="logo">
+<h1>SARS Services</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact</a>
+<a href="printing.html">Printing</a>
+<a href="cipc.html">CIPC Services</a>
+<a href="sars.html">SARS Services</a>
+</nav>
+
+<section class="banner">
+<h2>Professional SARS & Tax Services</h2>
+<p>We provide trusted tax compliance, registrations, and advisory services.</p>
+</section>
+
+<div class="container services-list">
+<h2>Our SARS Services</h2>
+
+<details>
+  <summary>Registrations</summary>
+  <ul>
+    <li>Tax Registration: R100</li>
+    <li>VAT Registration: R4500</li>
+    <li>Custom Trust & Registration: R6900</li>
+    <li>PBO Registration: R5000</li>
+  </ul>
+</details>
+
+<details>
+  <summary>Tax Returns & Compliance</summary>
+  <ul>
+    <li>Tax Returns: R350</li>
+    <li>Tax Clearance: R450</li>
+    <li>Auto Assessment Status: R150</li>
+  </ul>
+</details>
+
+<details>
+  <summary>Licenses & Certificates</summary>
+  <ul>
+    <li>Import & Export License: R3790</li>
+  </ul>
+</details>
+
+<details>
+  <summary>Advisory & Representation</summary>
+  <ul>
+    <li>IT14 & RIP6: Negotiable</li>
+    <li>Tax Representative: R750</li>
+  </ul>
+</details>
+
+<a href="index.html" class="back-home">Back to Home</a>
+</div>
+
+<a href="https://wa.me/27648342014?text=Hi,%20I%20want%20to%20book%20SARS%20Services%20at%20Mokgalabja%20Legong%20Projects" 
+class="whatsapp-float" target="_blank">📲</a>
+
+<script>
+document.querySelectorAll('details').forEach(detail => {
+  detail.addEventListener('toggle', event => {
+    const ul = detail.querySelector('ul');
+    if (detail.open) {
+      ul.style.maxHeight = ul.scrollHeight + "px";
+    } else {
+      ul.style.maxHeight = "0";
+    }
+  });
+});
+</script>
+
+<footer>
+<p>&copy; 2025 Mokgalabja Legong Projects</p>
+</footer>
+</body>
+</html>
